@@ -71,7 +71,7 @@ const SEARCHES = [
 
 const VIDEOS = [
   'media/videos/Goodboy.mp4',
-  'media/videos/video2.mp4'
+  'media/videos/video2.mp4',
 ]
 
 const FILE_DOWNLOADS = [
